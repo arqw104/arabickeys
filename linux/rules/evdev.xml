@@ -1329,6 +1329,33 @@
   </variantList>
 </layout>
 
+
+<layout>
+  <configItem>
+    <name>frs</name>
+    <shortDescription>fr</shortDescription>
+    <description>French (QWERTY layout)</description>
+    <languageList>
+      <iso639Id>fra</iso639Id>
+    </languageList>
+  </configItem>
+  <variantList>
+    <variant>
+      <configItem>
+        <name>basic</name>
+        <description>French (numbers letters )</description>
+      </configItem>
+    </variant>
+    <variant>
+      <configItem>
+        <name>l</name>
+        <description>French (letters numbers)</description>
+      </configItem>
+    </variant>
+  </variantList>
+</layout>
+
+
     <layout>
       <configItem>
         <name>us</name>
